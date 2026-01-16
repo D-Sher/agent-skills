@@ -1,0 +1,18 @@
+{
+  "toolId": "brand.hero",
+  "version": "1.0.0",
+  "schema": {
+    "type": "object",
+    "required": ["headline", "subheadline", "ctaLabel", "ctaUrl"],
+    "properties": {
+      "headline": { "type": "string", "title": "Headline" },
+      "subheadline": { "type": "string", "title": "Subheadline" },
+      "ctaLabel": { "type": "string", "title": "CTA Label" },
+      "ctaUrl": { "type": "string", "title": "CTA URL" }
+    }
+  },
+  "permissions": {
+    "allowedRoles": ["guest", "admin"]
+  },
+  "events": []
+}

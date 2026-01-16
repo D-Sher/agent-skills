@@ -1,0 +1,73 @@
+{
+  "siteId": "customer-a",
+  "routes": [
+    { "path": "/", "pageId": "home" },
+    { "path": "/admin", "pageId": "adminHome" },
+    { "path": "/products/:id", "pageId": "productDetail" }
+  ],
+  "pages": {
+    "home": {
+      "title": "Customer A - Home",
+      "sections": [
+        {
+          "id": "hero",
+          "widgets": [
+            {
+              "id": "hero-1",
+              "toolId": "brand.hero",
+              "props": {
+                "headline": "Launch faster with Contract-Driven UI",
+                "subheadline": "Non-engineers can edit pages without redeploying.",
+                "ctaLabel": "Open Editor",
+                "ctaUrl": "/editor"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "adminHome": {
+      "title": "Admin Dashboard",
+      "sections": [
+        {
+          "id": "stats",
+          "widgets": [
+            {
+              "id": "stats-1",
+              "toolId": "admin.stats",
+              "props": {
+                "title": "Today at a glance",
+                "items": [
+                  { "label": "Orders", "value": "128" },
+                  { "label": "Revenue", "value": "$12,430" },
+                  { "label": "Errors", "value": "2" }
+                ]
+              },
+              "visibility": { "roleIn": ["admin"] }
+            }
+          ]
+        }
+      ]
+    },
+    "productDetail": {
+      "title": "Product Detail",
+      "sections": [
+        {
+          "id": "product",
+          "widgets": [
+            {
+              "id": "hero-2",
+              "toolId": "brand.hero",
+              "props": {
+                "headline": "Product spotlight",
+                "subheadline": "Dynamic routing works with /products/:id",
+                "ctaLabel": "Back to Home",
+                "ctaUrl": "/customer-a"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
