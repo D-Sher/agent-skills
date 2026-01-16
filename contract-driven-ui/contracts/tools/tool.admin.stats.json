@@ -1,0 +1,27 @@
+{
+  "toolId": "admin.stats",
+  "version": "1.0.0",
+  "schema": {
+    "type": "object",
+    "required": ["title", "items"],
+    "properties": {
+      "title": { "type": "string", "title": "Title" },
+      "items": {
+        "type": "array",
+        "title": "Items",
+        "items": {
+          "type": "object",
+          "required": ["label", "value"],
+          "properties": {
+            "label": { "type": "string", "title": "Label" },
+            "value": { "type": "string", "title": "Value" }
+          }
+        }
+      }
+    }
+  },
+  "permissions": {
+    "allowedRoles": ["admin"]
+  },
+  "events": []
+}
